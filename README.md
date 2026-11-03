@@ -6,10 +6,7 @@
 
 ### 사용해 본 기술 스택
 
-- <img src="https://skillicons.dev/icons?i=js" width="24" height="24" alt="JavaScript" /> **JavaScript**
-- <img src="https://skillicons.dev/icons?i=java" width="24" height="24" alt="Java" /> **Java**
 - <img src="https://skillicons.dev/icons?i=python" width="24" height="24" alt="Python" /> **Python**
-- <img src="https://skillicons.dev/icons?i=swift" width="24" height="24" alt="Swift" /> **Swift**
 
 ### 개발한 프로젝트
 

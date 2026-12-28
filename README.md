@@ -8,7 +8,6 @@ Python·FastAPI로 API를 만들고 JavaScript·TypeScript로 웹 도구를 구�
 
 | 프로젝트 | 기여와 결과 | 코드·시연 |
 | --- | --- | --- |
-| [하이텔 GO 도우미](https://hitelgo.com/) | 독립 웹 메뉴 찾기와 Chrome 확장, 하이텔 사용 안내 및 검색 콘텐츠 개선 | [확장 코드](https://github.com/onechamp965/hitel-go-helper) · [검증 기록](https://chae-junhyeok-public-portfolio.vercel.app/#hitel-go) |
 | [MOVID AI](https://chae-junhyeok-public-portfolio.vercel.app/#movid) | 팀 프로젝트의 AI 코치와 운동 기록 연동 | [포트폴리오 데모](https://github.com/onechamp965/movid-ai-demo) · [팀 코드와 기여 범위](https://github.com/Yubin-saves-the-world/Project/tree/main/AI) |
 | [Search Optimization Lab](https://github.com/onechamp965/search-optimization-lab) | 콘텐츠 진단, 검색 관찰, 조건별 비교를 위한 브라우저 도구 3종 | [포트폴리오 화면과 검증](https://chae-junhyeok-public-portfolio.vercel.app/#projects) |
 | [상품 정보 가이드](https://chae-junhyeok-public-portfolio.vercel.app/apps/wii-guide/index.html) | 두 로컬 AI에 같은 구매 질문 8개를 적용한 정보 구조 시안 | [시안 코드](https://github.com/onechamp965/product-information-guide) |
